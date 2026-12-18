@@ -3,7 +3,7 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<meta name="description" content="Eight free freezes and alerts that close the identity-theft gaps a credit freeze misses. No sign-up, nothing leaves your device.">
+<meta name="description" content="Thirteen free steps: freezes that close the identity-theft gaps a credit freeze misses, plus protections that make your personal details useless to scammers. No sign-up, nothing leaves your device.">
 <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns=%27http://www.w3.org/2000/svg%27 viewBox=%270 0 32 32%27%3E%3Crect width=%2732%27 height=%2732%27 rx=%276%27 fill=%27%231f5f6b%27/%3E%3Cpath d=%27M10 15v-3a6 6 0 0 1 12 0v3%27 stroke=%27white%27 stroke-width=%273%27 fill=%27none%27/%3E%3Crect x=%278%27 y=%2715%27 width=%2716%27 height=%2711%27 rx=%272%27 fill=%27white%27/%3E%3C/svg%3E">
 <title>Identity Lockdown Checklist</title>
 <link rel="preconnect" href="https://fonts.googleapis.com">
@@ -52,6 +52,8 @@ a { color: var(--accent); text-underline-offset: 3px; }
 a:focus-visible, input:focus-visible, button:focus-visible { outline: 3px solid var(--accent); outline-offset: 3px; border-radius: 4px; }
 .lead { display: grid; gap: 12px; }
 .lead p { color: var(--muted); max-width: 62ch; }
+.part { font-size: 1.6rem; margin-top: 12px; }
+.part-lead { color: var(--muted); max-width: 62ch; margin-top: -16px; }
 .eyebrow { font-size: .8rem; letter-spacing: .08em; text-transform: uppercase; color: var(--accent); font-weight: 700; }
 
 .meter { background: var(--paper); border: 1px solid var(--line); border-radius: 12px; padding: 18px 20px; display: grid; gap: 10px; }
@@ -103,21 +105,23 @@ footer { color: var(--muted); font-size: .9rem; display: grid; gap: 6px; border-
   <header class="lead">
     <span class="eyebrow">Free · no sign-up · nothing leaves your device</span>
     <h1>Identity Lockdown Checklist</h1>
-    <p>A credit freeze at the three big bureaus is a good start, but it doesn't cover everything. Thieves can open bank accounts, phone and utility service, or file a tax return in your name through other doors. These eight steps close the main ones. Each is free and takes about 10–20 minutes.</p>
+    <p>A credit freeze at the three big bureaus is a good start, but it doesn't cover everything. Thieves can open bank accounts, phone and utility service, or file a tax return in your name through other doors. Part 1 closes the main ones. Part 2 covers what freezes can't: scammers who use your personal details, which are easy to find online, to fool you or take over your accounts. Every step is free and most take 10–20 minutes.</p>
   </header>
 
   <section class="meter" aria-live="polite">
     <div class="meter-top">
-      <span class="meter-count" id="count">0 of 8 done</span>
+      <span class="meter-count" id="count">0 of 13 done</span>
       <small id="saved">Your checkmarks stay on this device only.</small>
     </div>
-    <div class="track" role="progressbar" aria-valuemin="0" aria-valuemax="8" aria-valuenow="0" id="bar"><div class="fill" id="fill"></div></div>
+    <div class="track" role="progressbar" aria-valuemin="0" aria-valuemax="13" aria-valuenow="0" id="bar"><div class="fill" id="fill"></div></div>
   </section>
 
   <div class="note">
     <strong>Before you start</strong>
     <p>Type each website address yourself or use the buttons below. Never use a link or phone number from a text, email or caller. When a site gives you a PIN or password for your freeze, write it down on paper and keep it with your important papers.</p>
   </div>
+
+  <h2 class="part">Part 1: Stop new accounts in your name</h2>
 
   <ol class="steps">
     <li class="step" data-id="ssa">
@@ -230,11 +234,98 @@ footer { color: var(--muted); font-size: .9rem; display: grid; gap: 6px; border-
     </li>
   </ol>
 
+  <h2 class="part">Part 2: Make your details useless to scammers</h2>
+  <p class="part-lead">People-search sites sell your age, past addresses, phone numbers and relatives' names to anyone. Scammers use those details to sound legitimate. These five steps take away that advantage.</p>
+
+  <ol class="steps" start="9" style="counter-reset: step 8;">
+    <li class="step" data-id="codeword">
+      <div class="step-inner">
+        <h2>Set a family code word</h2>
+        <p class="why">"Grandparent" scams use a relative's real name, and sometimes an AI copy of their voice, to beg for emergency money. A code word only your family knows ends the call fast.</p>
+        <ul class="how">
+          <li>Pick a word or phrase that isn't online anywhere, such as an old family joke. Share it in person or by phone, never by text or email.</li>
+          <li>If a caller can't give it, hang up and call that relative on the number you already have for them.</li>
+        </ul>
+        <p class="tip">Real emergencies can wait the two minutes it takes to call back.</p>
+        <label class="check"><input type="checkbox" id="chk-codeword"> I've done this</label>
+      </div>
+    </li>
+
+    <li class="step" data-id="answers">
+      <div class="step-inner">
+        <h2>Replace your security answers and turn on two-step sign-in</h2>
+        <p class="why">Old addresses, your mother's maiden name and your first car are easy to look up, so real answers to security questions don't protect you. Two-step sign-in means a stolen password alone isn't enough.</p>
+        <ul class="how">
+          <li>Start with your email, bank and phone company accounts. Those are the ones thieves go after first.</li>
+          <li>Change each security answer to something made up, such as "purple anchor" for your first car. Keep the answers in a password manager or on paper with your PINs.</li>
+          <li>Turn on two-step sign-in (sometimes called "2-step verification") in each account's security settings. An authenticator app is safer than a text-message code.</li>
+        </ul>
+        <label class="check"><input type="checkbox" id="chk-answers"> I've done this</label>
+      </div>
+    </li>
+
+    <li class="step" data-id="carrier">
+      <div class="step-inner">
+        <h2>Lock your phone number</h2>
+        <p class="why">If a thief moves your number to their phone, they get your bank's text codes. Each big carrier has a free lock that blocks this. It's off unless you turn it on.</p>
+        <ul class="how">
+          <li><strong>Verizon:</strong> in the My Verizon app, turn on Number Lock and SIM Protection.</li>
+          <li><strong>AT&amp;T:</strong> in the AT&amp;T app, turn on Wireless Account Lock. It can only be switched on or off from the app.</li>
+          <li><strong>T-Mobile:</strong> in the T-Life app or at T-Mobile.com, turn on SIM Protection and Port Out Protection.</li>
+          <li>Other carrier: call the number on your bill and ask for a port-out lock or account PIN.</li>
+        </ul>
+        <p class="tip">Turn the lock off yourself first if you ever switch carriers or get a new phone.</p>
+        <div class="links">
+          <a href="https://www.verizon.com/about/account-security/unauthorized-port-outs" target="_blank" rel="noopener">Verizon</a>
+          <a href="https://www.att.com/wirelessaccountlock" target="_blank" rel="noopener">AT&amp;T</a>
+          <a href="https://www.t-mobile.com/" target="_blank" rel="noopener">T-Mobile</a>
+        </div>
+        <label class="check"><input type="checkbox" id="chk-carrier"> I've done this</label>
+      </div>
+    </li>
+
+    <li class="step" data-id="property">
+      <div class="step-inner">
+        <h2>Sign up for property fraud alerts</h2>
+        <p class="why">Thieves can file a fake deed or mortgage on a home they don't own. Your county clerk will email you, free, when anything is recorded in your name.</p>
+        <ul class="how">
+          <li>Search your county's name plus "clerk property fraud alert." Every Florida county offers one, and many counties in other states do too.</li>
+          <li>The Villages area: Sumter County uses propertyfraudalert.com, Lake County calls it Recording Notification Service, and Marion County has its own Property Alert.</li>
+          <li>Add each version of your name, for example with and without your middle initial.</li>
+        </ul>
+        <div class="links">
+          <a href="https://www.sumterclerk.com/property-fraud-alert-faq" target="_blank" rel="noopener">Sumter</a>
+          <a href="https://lakeclerkfl.gov/administrative_services/recording_notification_service.aspx" target="_blank" rel="noopener">Lake</a>
+          <a href="https://nvweb.marioncountyclerk.org/PropertyAlert/" target="_blank" rel="noopener">Marion</a>
+        </div>
+        <label class="check"><input type="checkbox" id="chk-property"> I've done this</label>
+      </div>
+    </li>
+
+    <li class="step" data-id="brokers">
+      <div class="step-inner">
+        <h2>Remove yourself from people-search sites</h2>
+        <p class="why">Fewer places showing your address, age and relatives means fewer details for scammers to use. It won't erase you, but it raises the effort.</p>
+        <ul class="how">
+          <li>Start with the PeopleConnect Suppression Center. One request covers TruthFinder, Intelius and Instant Checkmate, and paid removal services can't do it for you.</li>
+          <li>Search each site with your current and past addresses. Some sites, such as FastPeopleSearch, now refuse removal unless your state has a privacy law.</li>
+          <li>Listings come back. Check again every three to four months.</li>
+        </ul>
+        <div class="links">
+          <a href="https://suppression.peopleconnect.us/login" target="_blank" rel="noopener">PeopleConnect</a>
+          <a href="https://github.com/yaelwrites/Big-Ass-Data-Broker-Opt-Out-List" target="_blank" rel="noopener">Full opt-out list</a>
+        </div>
+        <label class="check"><input type="checkbox" id="chk-brokers"> I've done this</label>
+      </div>
+    </li>
+  </ol>
+
   <section class="help" aria-labelledby="help-h">
     <h2 id="help-h">Got a call, text or email that seems off?</h2>
     <p>Don't reply, click or call back the number it gives. Then use one of these:</p>
     <ul class="how">
       <li><strong>Check it with your bank:</strong> call the number on the back of your card.</li>
+      <li><strong>A caller who "knows" you is not proof.</strong> Your age, past addresses and relatives' names are sold online. Hang up and call back on a number you look up yourself.</li>
       <li><strong>Talk to a person for free:</strong> AARP Fraud Watch Helpline, <span class="phone">877-908-3360</span>, weekdays 8 a.m.–8 p.m. Eastern. Open to anyone, member or not.</li>
       <li><strong>Report it:</strong> <a href="https://reportfraud.ftc.gov/" target="_blank" rel="noopener">reportfraud.ftc.gov</a>. If you lost money, also report it at <a href="https://www.ic3.gov/" target="_blank" rel="noopener">ic3.gov</a>.</li>
     </ul>
@@ -243,7 +334,7 @@ footer { color: var(--muted); font-size: .9rem; display: grid; gap: 6px; border-
   <button class="reset" id="reset" type="button">Clear my checkmarks</button>
 
   <footer>
-    <p>Links and phone numbers checked October 27, 2026. Companies change their sites, so if a link stops working, search the company's name plus "security freeze."</p>
+    <p>Part 1 links and phone numbers checked October 27, 2026. Part 2 checked December 18, 2026. Companies change their sites, so if a link stops working, search the company's name plus "security freeze."</p>
     <p>Open source on <a href="https://github.com/jdelewese-ops/lockdown-guide">GitHub</a>. No cookies, no analytics, no accounts.</p>
     <p>This checklist gives general information and isn't legal or financial advice. It isn't connected to any agency or company listed.</p>
   </footer>
@@ -269,9 +360,10 @@ footer { color: var(--muted); font-size: .9rem; display: grid; gap: 6px; border-
       s.classList.toggle("is-done", on);
       if (on) done++;
     });
-    document.getElementById("count").textContent = done === total ? "All 8 done. You're locked down." : done + " of " + total + " done";
+    document.getElementById("count").textContent = done === total ? "All " + total + " done. You're locked down." : done + " of " + total + " done";
     document.getElementById("fill").style.width = (done / total * 100) + "%";
     document.getElementById("bar").setAttribute("aria-valuenow", done);
+    document.getElementById("bar").setAttribute("aria-valuemax", total);
   }
 
   steps.forEach(function (s) {

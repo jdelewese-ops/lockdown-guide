@@ -4,7 +4,9 @@ A free, one-page checklist that walks people through the freezes and alerts a st
 
 **Live site:** https://jdelewese-ops.github.io/lockdown-guide/
 
-## The 8 steps
+## The 13 steps
+
+**Part 1: Stop new accounts in your name**
 
 1. Claim your my Social Security account
 2. Freeze credit at Equifax, Experian and TransUnion
@@ -15,13 +17,21 @@ A free, one-page checklist that walks people through the freezes and alerts a st
 7. Turn on bank and card alerts
 8. Keep your freeze PINs in one safe place
 
+**Part 2: Make your details useless to scammers**
+
+9. Set a family code word
+10. Replace security answers and turn on two-step sign-in
+11. Lock your phone number with your carrier
+12. Sign up for county property fraud alerts
+13. Remove yourself from people-search sites
+
 ## Privacy
 
 No accounts, cookies or analytics. Checkmarks are saved only in the visitor's own browser.
 
 ## Keeping it accurate
 
-Links and phone numbers were checked on October 27, 2026. Companies change their sites, so recheck each link before sharing widely.
+Part 1 links and phone numbers were checked on October 27, 2026; Part 2 on December 18, 2026. Companies change their sites, so recheck each link before sharing widely.
 
 ## Editing
 
